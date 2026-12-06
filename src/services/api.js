@@ -1,6 +1,9 @@
 import axios from "axios";
 
-const URL_API = import.meta.env.VITE_API_URL;
+const URL_API =
+  import.meta.env.VITE_API_URL ||
+  `${window.location.protocol}//${window.location.hostname}:8000`;
+
 const CLE_ACCESS = "elab_access";
 const CLE_REFRESH = "elab_refresh";
 
